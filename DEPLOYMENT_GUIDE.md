@@ -24,6 +24,17 @@ Vercel deploys your code directly from a GitHub repository.
    ```
 *(Replace `YOUR_GITHUB_USERNAME` with your actual username).*
 
+**Troubleshooting GitHub Authentication (`git push`):**
+GitHub no longer accepts account passwords for command-line access. You need to use a **Personal Access Token (PAT)**:
+1. Go to [GitHub Settings > Developer Settings > Personal access tokens > Tokens (classic)](https://github.com/settings/tokens).
+2. Click **Generate new token (classic)**.
+3. Give it a note (e.g., "MacBook terminal"), set expiration to "No expiration", and check the `repo` scope (full control of private repositories).
+4. Click **Generate token** and **copy the token** (it starts with `ghp_`).
+5. In your terminal, when you run `git push -u origin main`, enter your GitHub username. When prompted for the password, paste the **Personal Access Token** instead of your actual password.
+
+## Note on GitHub Pages (`github.io`)
+While GitHub Pages is free, it **only supports static websites** (HTML/CSS/Basic JS). Your XP Life OS is a complex web application that uses **Next.js Server Actions** and **API Routes** to securely talk to Supabase and Google Calendar. These require a Node.js backend server to run. Therefore, the app cannot be deployed to GitHub Pages. Vercel is highly recommended because it provides this necessary server environment for free.
+
 ## Step 3: Deploy on Vercel
 1. Go to [vercel.com](https://vercel.com) and sign up/log in with your GitHub account.
 2. Click **Add New... > Project**.
