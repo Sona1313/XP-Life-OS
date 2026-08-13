@@ -1,0 +1,49 @@
+[
+  {
+    "title": "Check timeline update and...",
+    "startTime": "03:46",
+    "endTime": "04:46",
+    "sector": "CAPTURE",
+    "tags": [
+      "Due:2026-07-15T03:46"
+    ],
+    "id": "1784067266311"
+  },
+  {
+    "id": "1",
+    "startTime": "07:00",
+    "endTime": "08:30",
+    "title": "Morning Routine & Lift",
+    "sector": "SECTOR 1",
+    "tags": []
+  },
+  {
+    "id": "2",
+    "startTime": "09:00",
+    "endTime": "12:00",
+    "title": "Robotics Lab Session",
+    "sector": "ACTIVE",
+    "tags": [
+      "Robotics",
+      "Academics"
+    ]
+  },
+  {
+    "id": "3",
+    "startTime": "13:30",
+    "endTime": "15:00",
+    "title": "Submit Application Draft",
+    "sector": "JobApp",
+    "tags": [
+      "JobApp"
+    ]
+  },
+  {
+    "id": "4",
+    "startTime": "17:00",
+    "endTime": "18:00",
+    "title": "Scheduled Pitstop (Dinner)",
+    "sector": "SECTOR 4",
+    "tags": []
+  }
+]

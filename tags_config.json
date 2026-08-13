@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Quotes",
+    "color": "emerald",
+    "mappedTab": "projects-general"
+  },
+  {
+    "name": "Weight",
+    "color": "rose",
+    "mappedTab": "projects-general"
+  },
+  {
+    "name": "Project",
+    "color": "teal",
+    "mappedTab": "projects-general"
+  },
+  {
+    "name": "Generalp",
+    "color": "blue",
+    "mappedTab": "projects-general"
+  },
+  {
+    "name": "Xp",
+    "color": "amber",
+    "mappedTab": "projects-general"
+  }
+]

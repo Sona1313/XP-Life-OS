@@ -1,0 +1,20 @@
+{
+  "2026-07-14": {
+    "DIET": {
+      "08:30 Breakfast & Supplements": false
+    },
+    "EXERCISE": {
+      "07:15 Morning exercise (Gym/Run)": false,
+      "19:00 Walk before dinner": false
+    }
+  },
+  "2026-07-15": {
+    "EXERCISE": {
+      "07:15 Morning exercise (Gym/Run)": true
+    },
+    "DIET": {
+      "08:30 Breakfast & Supplements": true,
+      "13:00 Lunch & Walk": true
+    }
+  }
+}
