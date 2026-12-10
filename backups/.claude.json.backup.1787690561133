@@ -1,0 +1,29 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "firstStartTime": "2026-08-25T19:09:30.942Z",
+  "firstStartVersion": "2.1.245",
+  "machineID": "b5335f73e113a924b4dcac3be6210c8f1c267f76ca1d293ddfc29488249bfa86",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 13,
+  "userID": "9478de6d7bd67f61e773397ba5d53087d207ae5b33be4e8cb0980dc17bf6e03b",
+  "changelogLastFetched": 1787684971056,
+  "autoUpdatesProtectedForNative": true,
+  "projects": {
+    "/Users/Sonakshi/Desktop/Projects/XP": {
+      "allowedTools": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 0,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "hasUnseenTeamArtifacts": false
+    }
+  }
+}

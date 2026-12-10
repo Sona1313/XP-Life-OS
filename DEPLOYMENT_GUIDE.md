@@ -63,7 +63,8 @@ Your authentication needs to know the new live URL to allow logins.
 2. Navigate to **APIs & Services > Credentials**.
 3. Edit your OAuth 2.0 Client ID.
 4. Under **Authorized JavaScript origins**, add your Vercel URL (`https://xp-life-os.vercel.app`).
-5. Under **Authorized redirect URIs**, add `https://xp-life-os.vercel.app/auth/callback`.
+5. Under **Authorized redirect URIs**, add `
+`.
 6. Save.
 
 ## You're Done! 🎉
